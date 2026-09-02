@@ -30,7 +30,7 @@ went 10/10 in 35s. One task (`region-error-misclass`) turned out to be
 ambiguous — several real incidents match its wording — and both arms fail it
 (0/10 vs 1/10); it is kept and disclosed rather than dropped.
 
-## Why these tasks
+## Why These Tasks
 
 This is **not** a general-purpose public benchmark: the questions target our
 own org's history, because that's the point — `entire` searches the agent
@@ -80,7 +80,7 @@ in 90/90 runs (its first tool call in 66/90).
 - n=10 per cell, one model, wall clock includes API variance. Grading is
   substring-based and hand-audited; one ambiguous task is disclosed above.
 
-## Running it against your own org
+## Running It against Your Own Org
 
 Requirements: `claude` CLI, `git`/`gh` access to your org, and the `entire`
 CLI logged in. Edit `ANCHOR_REMOTE` in `run.py` to any repo in your org and
