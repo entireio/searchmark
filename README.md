@@ -1,4 +1,4 @@
-# search-mark
+# searchmark
 
 Can an AI coding agent answer *"why is our code like this?"* better with
 [`entire search`](https://entire.io) than with everything git offers?
